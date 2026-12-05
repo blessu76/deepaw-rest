@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -44,7 +45,9 @@ class SiteTest(unittest.TestCase):
         self.assertIn(b"GitHub Pages",self.files["privacy/index.html"])
         self.assertIn(b"no ads or purchases",self.files["terms/index.html"])
         xml=ElementTree.fromstring(self.files["sitemap.xml"])
-        self.assertEqual(len(list(xml)),12*len(site.PAGES))
+        root=Path(__file__).resolve().parents[1]
+        published={slug:json.loads((root/"content/journal"/slug).read_text())["editions"] for slug in (root/"content/journal").glob("*.json")}
+        self.assertEqual(len(list(xml)),12*(len(site.PAGES)+len(journal.publishable(published))))
 
 
 if __name__=="__main__": unittest.main()

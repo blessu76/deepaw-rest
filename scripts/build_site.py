@@ -47,7 +47,7 @@ def route(lang, page=""):
 def page_html(lang, page, c, posts=None):
     posts = posts or {}
     slug = page.removeprefix("journal/") if page.startswith("journal/") else None
-    title = c["brand"] if page == "" else (posts[slug]["editions"][lang]["title"] if slug in posts else {"play":c["how"],"journal":c["journal"],"privacy":c["privacy"],"terms":c["terms"]}[page])
+    title = c["brand"] if page == "" else (posts[slug][lang]["title"] if slug in posts else {"play":c["how"],"journal":c["journal"],"privacy":c["privacy"],"terms":c["terms"]}[page])
     desc = c["desc"] if page == "" else title + " · " + c["brand"]
     urls = {code: BASE + route(code,page) for code in languages.SUPPORTED}
     alternates = seo.alternate_links(urls, urls["en"])
@@ -57,10 +57,10 @@ def page_html(lang, page, c, posts=None):
         body = f'<section class="hero"><div><p class="eyebrow">{esc(c["genre"])}</p><h1>{esc(c["tag"])}</h1><p>{esc(c["desc"])}</p><a class="button" href="{route(lang,"play")}">{esc(c["how"])}</a></div><div class="art-placeholder" aria-label="Deepaw art placeholder"><span>◌</span><small>DEEPAW · ART PREVIEW</small></div></section><section class="facts"><h2>{esc(c["how"])}</h2><ul><li>↙ &nbsp; ↓ &nbsp; ↘</li><li>5 columns · rocks · gems</li><li>Fields → clay → fossils → caves → magma → crystals</li></ul></section>'
     elif page == "play": body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(c["play"])}</p></article>'
     elif page == "journal":
-        cards = "".join(f'<li><a href="{route(lang,"journal/"+post_slug)}"><h2>{esc(post["editions"][lang]["title"])}</h2><p>{esc(post["editions"][lang]["summary"])}</p></a></li>' for post_slug,post in posts.items())
+        cards = "".join(f'<li><a href="{route(lang,"journal/"+post_slug)}"><h2>{esc(post[lang]["title"])}</h2><p>{esc(post[lang]["summary"])}</p></a></li>' for post_slug,post in posts.items())
         body = f'<article class="document"><h1>{esc(title)}</h1>{"<ul>"+cards+"</ul>" if cards else "<p>"+esc(c["empty"])+"</p>"}</article>'
     elif slug:
-        edition = posts[slug]["editions"][lang]
+        edition = posts[slug][lang]
         paragraphs = edition["body"] if isinstance(edition["body"],list) else [edition["body"]]
         body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(edition["summary"])}</p>{"".join("<p>"+esc(p)+"</p>" for p in paragraphs)}</article>'
     else:
@@ -77,7 +77,7 @@ def expected_files():
     for path in sorted((ROOT / "content/journal").glob("*.json")):
         drafts[path.stem] = json.loads(path.read_text(encoding="utf-8"))["editions"]
     editions = {
-        slug: {lang: {**edition, "url": BASE + route(lang, "journal/" + slug)} for lang, edition in post["editions"].items()}
+        slug: {lang: {**edition, "url": BASE + route(lang, "journal/" + slug)} for lang, edition in post.items()}
         for slug, post in drafts.items()
     }
     published = journal.publishable(editions)
