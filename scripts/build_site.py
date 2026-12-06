@@ -68,7 +68,8 @@ def page_html(lang, page, c, posts=None):
         body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(text)}</p><h2>Contact</h2><p><a href="mailto:{CONTACT}">{CONTACT}</a></p></article>'
     js = hashlib.sha256((ROOT / "assets/site.js").read_bytes()).hexdigest()[:12]
     css = hashlib.sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12]
-    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(seo.meta_desc(desc))}"><meta name="theme-color" content="#efe7d3"><title>{esc(title)} · Deepaw</title><link rel="canonical" href="{urls[lang]}">{alternates}<link rel="stylesheet" href="/assets/site.css?v={css}"><script src="/assets/site.js?v={js}" defer></script></head><body><header><a class="brand" href="{route(lang)}">● DEEPAW</a><nav>{navigation}</nav><label class="sr-only" for="language">Language</label><select id="language">{options}</select></header><main>{body}</main><footer><span>ipe Studio</span>{navigation}</footer></body></html>'''
+    og = hashlib.sha256((ROOT / "public/assets/og-image.png").read_bytes()).hexdigest()[:12]
+    return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(seo.meta_desc(desc))}"><meta name="theme-color" content="#efe7d3"><meta property="og:type" content="website"><meta property="og:title" content="{esc(title)} · Deepaw"><meta property="og:description" content="{esc(seo.meta_desc(desc))}"><meta property="og:image" content="{BASE}/assets/og-image.png?v={og}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v={og}"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v={og}"><title>{esc(title)} · Deepaw</title><link rel="canonical" href="{urls[lang]}">{alternates}<link rel="stylesheet" href="/assets/site.css?v={css}"><script src="/assets/site.js?v={js}" defer></script></head><body><header><a class="brand" href="{route(lang)}">● DEEPAW</a><nav>{navigation}</nav><label class="sr-only" for="language">Language</label><select id="language">{options}</select></header><main>{body}</main><footer><span>ipe Studio</span>{navigation}</footer></body></html>'''
 
 def expected_files():
     # Keep every draft out of the generated site until all locale editions pass
@@ -81,7 +82,7 @@ def expected_files():
         for slug, post in drafts.items()
     }
     published = journal.publishable(editions)
-    files = {"assets/site.css":(ROOT/"assets/site.css").read_bytes(), "assets/site.js":(ROOT/"assets/site.js").read_bytes(), "CNAME":(DOMAIN+"\n").encode(), ".nojekyll":b""}
+    files = {"assets/site.css":(ROOT/"assets/site.css").read_bytes(), "assets/site.js":(ROOT/"assets/site.js").read_bytes(), "assets/favicon-32.png":(ROOT/"public/assets/favicon-32.png").read_bytes(), "assets/apple-touch-icon.png":(ROOT/"public/assets/apple-touch-icon.png").read_bytes(), "assets/og-image.png":(ROOT/"public/assets/og-image.png").read_bytes(), "CNAME":(DOMAIN+"\n").encode(), ".nojekyll":b""}
     entries=[]
     for lang in languages.SUPPORTED:
         c=copy_for(lang)
