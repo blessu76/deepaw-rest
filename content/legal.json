@@ -1,9 +1,10 @@
 {
   "en": {
     "contact_title": "Contact",
+    "effective": "Effective date: December 6, 2026",
     "privacy": [
       ["1. Information the game collects", "Deepaw does not collect personal information. It has no ipe account or game server, and includes no advertising, analytics, or tracking SDKs. Your best depth and fossil collection are saved on your device. When you use a leaderboard, your score and platform nickname are sent to Apple Game Center on iOS or Google Play Games on Android; Apple or Google processes that information under its own privacy policy. ipe does not receive it."],
-      ["2. Device storage and iCloud", "Game progress is stored locally. On iOS, if you have enabled iCloud, your progress can sync through your own iCloud account between devices signed in to the same Apple account. Apple provides that sync; ipe has no server and does not receive the data. Android progress is stored on the device. Removing the app or resetting a device may remove locally stored data."],
+      ["2. Device storage and iCloud", "Game progress is stored locally. On iOS, if you have enabled iCloud, your progress can sync through your own iCloud account between devices signed in to the same Apple account. Apple provides that sync; ipe has no server and does not receive the data. Android progress is stored on the device. Depending on your device's Android backup settings, it may be included in a Google account backup; ipe does not receive it. Removing the app or resetting a device may remove locally stored data."],
       ["3. Website", "This website stores your language choice in your browser. GitHub Pages hosts the site and may record visitor IP addresses in security logs. ipe does not collect or use those hosting logs. The site has no analytics or tracking tools."],
       ["4. Changes", "We will update this policy if the app's data practices change." ]
     ],
@@ -17,9 +18,10 @@
   },
   "ko": {
     "contact_title": "문의",
+    "effective": "시행일: 2026년 12월 6일",
     "privacy": [
       ["1. 게임이 수집하는 정보", "꾹꾹 땅굴(Deepaw)은 개인정보를 수집하지 않습니다. ipe 계정이나 게임 서버가 없고, 광고·분석·추적 SDK도 포함하지 않습니다. 최고 깊이와 화석 도감은 기기에 저장됩니다. 순위표를 이용하면 점수와 플랫폼 닉네임이 iOS에서는 Apple Game Center, Android에서는 Google Play Games로 전송되며, 해당 정보는 Apple 또는 Google이 각자의 개인정보 처리방침에 따라 처리합니다. ipe는 이 정보를 받지 않습니다."],
-      ["2. 기기 저장과 iCloud", "게임 진행은 기기에 저장됩니다. iOS에서 iCloud를 켜면 같은 Apple 계정으로 로그인한 기기끼리 이용자 본인의 iCloud를 통해 진행이 동기화될 수 있습니다. 동기화는 Apple이 제공하며 ipe 서버는 없고 ipe는 데이터를 받지 않습니다. Android 진행 데이터는 기기에 저장됩니다. 앱 삭제나 기기 초기화로 기기에 저장된 데이터가 사라질 수 있습니다."],
+      ["2. 기기 저장과 iCloud", "게임 진행은 기기에 저장됩니다. iOS에서 iCloud를 켜면 같은 Apple 계정으로 로그인한 기기끼리 이용자 본인의 iCloud를 통해 진행이 동기화될 수 있습니다. 동기화는 Apple이 제공하며 ipe 서버는 없고 ipe는 데이터를 받지 않습니다. Android 진행 데이터는 기기에 저장되며, 기기의 Android 백업 설정에 따라 Google 계정 백업에 포함될 수 있습니다. ipe는 이 백업을 받지 않습니다. 앱 삭제나 기기 초기화로 기기에 저장된 데이터가 사라질 수 있습니다."],
       ["3. 웹사이트", "이 웹사이트는 선택한 언어를 브라우저에 저장합니다. GitHub Pages가 사이트를 호스팅하며 보안 로그에 방문자 IP 주소를 기록할 수 있습니다. ipe는 호스팅 로그를 수집하거나 이용하지 않습니다. 사이트에는 분석·추적 도구가 없습니다."],
       ["4. 변경", "앱의 데이터 처리 방식이 바뀌면 이 방침을 갱신합니다."]
     ],
@@ -33,9 +35,10 @@
   },
   "ja": {
     "contact_title": "お問い合わせ",
+    "effective": "施行日：2026年12月6日",
     "privacy": [
       ["1. ゲームが収集する情報", "Deepaw は個人情報を収集しません。ipe アカウントやゲームサーバーはなく、広告・分析・追跡 SDK も含みません。最高到達深度と化石図鑑は端末に保存されます。ランキングを利用すると、スコアとプラットフォームのニックネームが iOS では Apple Game Center、Android では Google Play Games に送信され、Apple または Google が各社のプライバシーポリシーに従って処理します。ipe はこれらを受け取りません。"],
-      ["2. 端末保存と iCloud", "ゲームの進行状況は端末に保存されます。iOS で iCloud を有効にすると、同じ Apple アカウントでサインインした端末間で、ご自身の iCloud を通じて同期される場合があります。同期は Apple が提供し、ipe のサーバーはなく、ipe はデータを受け取りません。Android の進行状況は端末に保存されます。アプリの削除や端末のリセットにより、端末内のデータが失われる場合があります。"],
+      ["2. 端末保存と iCloud", "ゲームの進行状況は端末に保存されます。iOS で iCloud を有効にすると、同じ Apple アカウントでサインインした端末間で、ご自身の iCloud を通じて同期される場合があります。同期は Apple が提供し、ipe のサーバーはなく、ipe はデータを受け取りません。Android の進行状況は端末に保存され、端末の Android バックアップ設定によっては Google アカウントのバックアップに含まれる場合があります。ipe はこのバックアップを受け取りません。アプリの削除や端末のリセットにより、端末内のデータが失われる場合があります。"],
       ["3. ウェブサイト", "このウェブサイトは選択した言語をブラウザーに保存します。GitHub Pages がサイトをホストし、セキュリティログに訪問者の IP アドレスを記録する場合があります。ipe はホスティングログを収集・利用しません。サイトに分析・追跡ツールはありません。"],
       ["4. 変更", "アプリのデータ取り扱いが変更された場合、このポリシーを更新します。"]
     ],
@@ -49,9 +52,10 @@
   },
   "zh-Hant": {
     "contact_title": "聯絡方式",
+    "effective": "生效日期：2026年12月6日",
     "privacy": [
       ["1. 遊戲收集的資訊", "Deepaw 不會收集個人資料。遊戲沒有 ipe 帳戶或遊戲伺服器，也不含廣告、分析或追蹤 SDK。最高深度與化石圖鑑儲存在您的裝置。使用排行榜時，分數與平台暱稱會傳送至 iOS 的 Apple Game Center 或 Android 的 Google Play Games，並由 Apple 或 Google 依其隱私權政策處理。ipe 不會收到這些資料。"],
-      ["2. 裝置儲存與 iCloud", "遊戲進度儲存在裝置。若您在 iOS 開啟 iCloud，進度可能透過您自己的 iCloud，在登入相同 Apple 帳戶的裝置間同步。同步由 Apple 提供；ipe 沒有伺服器，也不會收到資料。Android 進度儲存在裝置。刪除應用程式或重置裝置可能會移除裝置上的資料。"],
+      ["2. 裝置儲存與 iCloud", "遊戲進度儲存在裝置。若您在 iOS 開啟 iCloud，進度可能透過您自己的 iCloud，在登入相同 Apple 帳戶的裝置間同步。同步由 Apple 提供；ipe 沒有伺服器，也不會收到資料。Android 進度儲存在裝置，並可能依裝置的 Android 備份設定而包含在 Google 帳戶備份中；ipe 不會收到此備份。刪除應用程式或重置裝置可能會移除裝置上的資料。"],
       ["3. 網站", "本網站會在瀏覽器儲存您選擇的語言。GitHub Pages 負責託管網站，安全記錄可能包含訪客 IP 位址。ipe 不會收集或使用託管記錄。本網站沒有分析或追蹤工具。"],
       ["4. 變更", "若應用程式的資料處理方式有變更，我們會更新本政策。"]
     ],
@@ -65,9 +69,10 @@
   },
   "es": {
     "contact_title": "Contacto",
+    "effective": "Fecha de entrada en vigor: 6 de diciembre de 2026",
     "privacy": [
       ["1. Información que recopila el juego", "Deepaw no recopila datos personales. No tiene cuenta de ipe ni servidor de juego, y no incluye SDK de publicidad, analítica ni seguimiento. Tu mejor profundidad y colección de fósiles se guardan en el dispositivo. Al usar las clasificaciones, la puntuación y el apodo de la plataforma se envían a Apple Game Center en iOS o Google Play Games en Android; Apple o Google los trata según su propia política de privacidad. ipe no recibe esos datos."],
-      ["2. Almacenamiento e iCloud", "El progreso se guarda en el dispositivo. En iOS, si activas iCloud, puede sincronizarse mediante tu propio iCloud entre dispositivos con la misma cuenta de Apple. Apple ofrece esa sincronización; ipe no tiene servidor ni recibe los datos. En Android, el progreso se guarda en el dispositivo. Al borrar la app o restablecer el dispositivo podrían perderse los datos locales."],
+      ["2. Almacenamiento e iCloud", "El progreso se guarda en el dispositivo. En iOS, si activas iCloud, puede sincronizarse mediante tu propio iCloud entre dispositivos con la misma cuenta de Apple. Apple ofrece esa sincronización; ipe no tiene servidor ni recibe los datos. En Android, el progreso se guarda en el dispositivo y, según la configuración de copia de seguridad de Android del dispositivo, puede incluirse en una copia de seguridad de la cuenta de Google; ipe no la recibe. Al borrar la app o restablecer el dispositivo podrían perderse los datos locales."],
       ["3. Sitio web", "Este sitio guarda el idioma elegido en el navegador. GitHub Pages aloja el sitio y puede registrar direcciones IP en sus registros de seguridad. ipe no recopila ni utiliza esos registros. El sitio no utiliza herramientas de analítica ni seguimiento."],
       ["4. Cambios", "Actualizaremos esta política si cambian las prácticas de datos de la aplicación."]
     ],
@@ -81,9 +86,10 @@
   },
   "pt-BR": {
     "contact_title": "Contato",
+    "effective": "Data de vigência: 6 de dezembro de 2026",
     "privacy": [
       ["1. Informações coletadas pelo jogo", "Deepaw não coleta dados pessoais. Não há conta ipe nem servidor de jogo, e o app não inclui SDKs de publicidade, análise ou rastreamento. Sua melhor profundidade e coleção de fósseis ficam salvas no dispositivo. Ao usar classificações, a pontuação e o apelido da plataforma são enviados ao Apple Game Center no iOS ou ao Google Play Games no Android; Apple ou Google processa essas informações conforme sua própria política de privacidade. A ipe não as recebe."],
-      ["2. Armazenamento no dispositivo e iCloud", "O progresso fica salvo no dispositivo. No iOS, se você ativar o iCloud, ele poderá ser sincronizado pelo seu próprio iCloud entre dispositivos conectados à mesma conta Apple. A Apple fornece essa sincronização; a ipe não tem servidor e não recebe os dados. No Android, o progresso fica no dispositivo. Apagar o app ou redefinir o aparelho pode remover os dados locais."],
+      ["2. Armazenamento no dispositivo e iCloud", "O progresso fica salvo no dispositivo. No iOS, se você ativar o iCloud, ele poderá ser sincronizado pelo seu próprio iCloud entre dispositivos conectados à mesma conta Apple. A Apple fornece essa sincronização; a ipe não tem servidor e não recebe os dados. No Android, o progresso fica no dispositivo e, conforme as configurações de backup do Android do aparelho, pode ser incluído em um backup da conta Google; a ipe não o recebe. Apagar o app ou redefinir o aparelho pode remover os dados locais."],
       ["3. Site", "Este site salva o idioma escolhido no navegador. O GitHub Pages hospeda o site e pode registrar endereços IP em logs de segurança. A ipe não coleta nem usa esses logs. O site não usa ferramentas de análise ou rastreamento."],
       ["4. Alterações", "Atualizaremos esta política se as práticas de dados do app mudarem."]
     ],
@@ -97,9 +103,10 @@
   },
   "fr": {
     "contact_title": "Contact",
+    "effective": "Date d'entrée en vigueur : 6 décembre 2026",
     "privacy": [
       ["1. Informations recueillies par le jeu", "Deepaw ne recueille aucune donnée personnelle. Il n'a ni compte ipe ni serveur de jeu et ne contient aucun SDK publicitaire, analytique ou de suivi. Votre meilleure profondeur et votre collection de fossiles sont enregistrées sur votre appareil. Lorsque vous utilisez les classements, votre score et votre pseudo de plateforme sont transmis à Apple Game Center sur iOS ou Google Play Games sur Android ; Apple ou Google les traite selon sa propre politique de confidentialité. ipe ne les reçoit pas."],
-      ["2. Stockage sur l'appareil et iCloud", "La progression est enregistrée sur l'appareil. Sur iOS, si iCloud est activé, elle peut être synchronisée via votre propre iCloud entre les appareils connectés au même compte Apple. Apple assure cette synchronisation ; ipe n'a pas de serveur et ne reçoit pas les données. Sur Android, la progression reste sur l'appareil. La suppression de l'application ou la réinitialisation de l'appareil peut effacer les données locales."],
+      ["2. Stockage sur l'appareil et iCloud", "La progression est enregistrée sur l'appareil. Sur iOS, si iCloud est activé, elle peut être synchronisée via votre propre iCloud entre les appareils connectés au même compte Apple. Apple assure cette synchronisation ; ipe n'a pas de serveur et ne reçoit pas les données. Sur Android, la progression reste sur l'appareil et, selon les réglages de sauvegarde Android de l'appareil, peut être incluse dans une sauvegarde du compte Google ; ipe ne la reçoit pas. La suppression de l'application ou la réinitialisation de l'appareil peut effacer les données locales."],
       ["3. Site web", "Ce site enregistre la langue choisie dans le navigateur. GitHub Pages héberge le site et peut consigner les adresses IP dans des journaux de sécurité. ipe ne collecte ni n'utilise ces journaux. Le site n'utilise aucun outil d'analyse ou de suivi."],
       ["4. Modifications", "Nous mettrons cette politique à jour si les pratiques de données de l'application changent."]
     ],
@@ -113,9 +120,10 @@
   },
   "de": {
     "contact_title": "Kontakt",
+    "effective": "Datum des Inkrafttretens: 6. Dezember 2026",
     "privacy": [
       ["1. Vom Spiel erfasste Informationen", "Deepaw erhebt keine personenbezogenen Daten. Es gibt weder ein ipe-Konto noch einen Spielserver; außerdem enthält das Spiel keine Werbe-, Analyse- oder Tracking-SDKs. Dein bester Tiefenrekord und deine Fossiliensammlung werden auf deinem Gerät gespeichert. Bei Nutzung der Ranglisten werden Punktzahl und Plattform-Spitzname an Apple Game Center unter iOS oder Google Play Games unter Android übermittelt. Apple oder Google verarbeitet diese Daten gemäß der eigenen Datenschutzrichtlinie. ipe erhält sie nicht."],
-      ["2. Gerätespeicherung und iCloud", "Der Spielfortschritt wird auf dem Gerät gespeichert. Wenn iCloud unter iOS aktiviert ist, kann er über deine eigene iCloud zwischen Geräten mit demselben Apple Account synchronisiert werden. Apple stellt diese Synchronisierung bereit; ipe hat keinen Server und erhält die Daten nicht. Unter Android bleibt der Fortschritt auf dem Gerät. Beim Löschen der App oder Zurücksetzen des Geräts können lokale Daten verloren gehen."],
+      ["2. Gerätespeicherung und iCloud", "Der Spielfortschritt wird auf dem Gerät gespeichert. Wenn iCloud unter iOS aktiviert ist, kann er über deine eigene iCloud zwischen Geräten mit demselben Apple Account synchronisiert werden. Apple stellt diese Synchronisierung bereit; ipe hat keinen Server und erhält die Daten nicht. Unter Android bleibt der Fortschritt auf dem Gerät und kann je nach Android-Sicherungseinstellung des Geräts in einer Sicherung des Google-Kontos enthalten sein; ipe erhält diese Sicherung nicht. Beim Löschen der App oder Zurücksetzen des Geräts können lokale Daten verloren gehen."],
       ["3. Website", "Diese Website speichert die gewählte Sprache in deinem Browser. GitHub Pages hostet die Website und kann IP-Adressen in Sicherheitsprotokollen speichern. ipe erhebt oder verwendet diese Hosting-Protokolle nicht. Die Website nutzt keine Analyse- oder Tracking-Tools."],
       ["4. Änderungen", "Wenn sich die Datenverarbeitung der App ändert, aktualisieren wir diese Richtlinie."]
     ],
@@ -129,9 +137,10 @@
   },
   "id": {
     "contact_title": "Kontak",
+    "effective": "Tanggal berlaku: 6 Desember 2026",
     "privacy": [
       ["1. Informasi yang dikumpulkan game", "Deepaw tidak mengumpulkan data pribadi. Game ini tidak memiliki akun ipe atau server game, serta tidak menyertakan SDK iklan, analitik, atau pelacakan. Kedalaman terbaik dan koleksi fosil disimpan di perangkat Anda. Saat menggunakan papan peringkat, skor dan nama panggilan platform dikirim ke Apple Game Center di iOS atau Google Play Games di Android; Apple atau Google memprosesnya menurut kebijakan privasi masing-masing. ipe tidak menerima informasi tersebut."],
-      ["2. Penyimpanan perangkat dan iCloud", "Progres game disimpan di perangkat. Di iOS, jika iCloud diaktifkan, progres dapat disinkronkan melalui iCloud milik Anda sendiri antarperangkat yang masuk dengan Akun Apple yang sama. Apple menyediakan sinkronisasi tersebut; ipe tidak memiliki server dan tidak menerima datanya. Di Android, progres disimpan di perangkat. Menghapus aplikasi atau mengatur ulang perangkat dapat menghapus data lokal."],
+      ["2. Penyimpanan perangkat dan iCloud", "Progres game disimpan di perangkat. Di iOS, jika iCloud diaktifkan, progres dapat disinkronkan melalui iCloud milik Anda sendiri antarperangkat yang masuk dengan Akun Apple yang sama. Apple menyediakan sinkronisasi tersebut; ipe tidak memiliki server dan tidak menerima datanya. Di Android, progres disimpan di perangkat dan, bergantung pada pengaturan cadangan Android perangkat, dapat disertakan dalam cadangan Akun Google; ipe tidak menerimanya. Menghapus aplikasi atau mengatur ulang perangkat dapat menghapus data lokal."],
       ["3. Situs web", "Situs ini menyimpan pilihan bahasa di browser Anda. GitHub Pages menghosting situs dan dapat mencatat alamat IP dalam log keamanan. ipe tidak mengumpulkan atau menggunakan log hosting tersebut. Situs ini tidak memakai alat analitik atau pelacakan."],
       ["4. Perubahan", "Kami akan memperbarui kebijakan ini jika praktik data aplikasi berubah."]
     ],
@@ -145,9 +154,10 @@
   },
   "th": {
     "contact_title": "ติดต่อ",
+    "effective": "วันที่มีผลบังคับใช้: 6 ธันวาคม 2026",
     "privacy": [
       ["1. ข้อมูลที่เกมเก็บรวบรวม", "Deepaw ไม่เก็บรวบรวมข้อมูลส่วนบุคคล ไม่มีบัญชี ipe หรือเซิร์ฟเวอร์เกม และไม่มี SDK โฆษณา วิเคราะห์ หรือ ติดตาม เกมบันทึกสถิติความลึกสูงสุดและคอลเลกชันฟอสซิลไว้ในอุปกรณ์ เมื่อใช้กระดานผู้นำ คะแนนและชื่อเล่นของแพลตฟอร์มจะส่งไปยัง Apple Game Center บน iOS หรือ Google Play Games บน Android โดย Apple หรือ Google เป็นผู้ประมวลผลตามนโยบายความเป็นส่วนตัวของตน ipe ไม่ได้รับข้อมูลดังกล่าว"],
-      ["2. การจัดเก็บในอุปกรณ์และ iCloud", "ความคืบหน้าของเกมจัดเก็บไว้ในอุปกรณ์ บน iOS หากเปิด iCloud ความคืบหน้าอาจซิงก์ผ่าน iCloud ของคุณเองระหว่างอุปกรณ์ที่ลงชื่อเข้าใช้ Apple Account เดียวกัน Apple เป็นผู้ให้บริการซิงก์นี้ ipe ไม่มีเซิร์ฟเวอร์และไม่ได้รับข้อมูล บน Android ความคืบหน้าจัดเก็บในอุปกรณ์ การลบแอปหรือรีเซ็ตอุปกรณ์อาจทำให้ข้อมูลในเครื่องสูญหาย"],
+      ["2. การจัดเก็บในอุปกรณ์และ iCloud", "ความคืบหน้าของเกมจัดเก็บไว้ในอุปกรณ์ บน iOS หากเปิด iCloud ความคืบหน้าอาจซิงก์ผ่าน iCloud ของคุณเองระหว่างอุปกรณ์ที่ลงชื่อเข้าใช้ Apple Account เดียวกัน Apple เป็นผู้ให้บริการซิงก์นี้ ipe ไม่มีเซิร์ฟเวอร์และไม่ได้รับข้อมูล บน Android ความคืบหน้าจัดเก็บในอุปกรณ์ และอาจรวมอยู่ในการสำรองข้อมูลบัญชี Google ตามการตั้งค่าสำรองข้อมูล Android ของอุปกรณ์ ipe ไม่ได้รับข้อมูลสำรองนี้ การลบแอปหรือรีเซ็ตอุปกรณ์อาจทำให้ข้อมูลในเครื่องสูญหาย"],
       ["3. เว็บไซต์", "เว็บไซต์นี้จัดเก็บภาษาที่คุณเลือกไว้ในเบราว์เซอร์ GitHub Pages โฮสต์เว็บไซต์และอาจบันทึก IP ในบันทึกความปลอดภัย ipe ไม่เก็บรวบรวมหรือใช้บันทึกโฮสต์ดังกล่าว เว็บไซต์ไม่มีเครื่องมือวิเคราะห์หรือติดตาม"],
       ["4. การเปลี่ยนแปลง", "เราจะปรับปรุงนโยบายนี้หากแนวทางจัดการข้อมูลของแอปเปลี่ยนแปลง"]
     ],
@@ -161,9 +171,10 @@
   },
   "vi": {
     "contact_title": "Liên hệ",
+    "effective": "Ngày có hiệu lực: 6 tháng 12 năm 2026",
     "privacy": [
       ["1. Thông tin trò chơi thu thập", "Deepaw không thu thập dữ liệu cá nhân. Trò chơi không có tài khoản ipe hoặc máy chủ trò chơi, đồng thời không chứa SDK quảng cáo, phân tích hay theo dõi. Độ sâu cao nhất và bộ sưu tập hóa thạch được lưu trên thiết bị của bạn. Khi dùng bảng xếp hạng, điểm số và biệt danh nền tảng được gửi đến Apple Game Center trên iOS hoặc Google Play Games trên Android; Apple hoặc Google xử lý theo chính sách quyền riêng tư riêng. ipe không nhận thông tin này."],
-      ["2. Lưu trữ trên thiết bị và iCloud", "Tiến trình trò chơi được lưu trên thiết bị. Trên iOS, nếu bật iCloud, tiến trình có thể đồng bộ qua iCloud của chính bạn giữa các thiết bị đăng nhập cùng Apple Account. Apple cung cấp tính năng đồng bộ; ipe không có máy chủ và không nhận dữ liệu. Trên Android, tiến trình được lưu trên thiết bị. Gỡ ứng dụng hoặc đặt lại thiết bị có thể xóa dữ liệu cục bộ."],
+      ["2. Lưu trữ trên thiết bị và iCloud", "Tiến trình trò chơi được lưu trên thiết bị. Trên iOS, nếu bật iCloud, tiến trình có thể đồng bộ qua iCloud của chính bạn giữa các thiết bị đăng nhập cùng Apple Account. Apple cung cấp tính năng đồng bộ; ipe không có máy chủ và không nhận dữ liệu. Trên Android, tiến trình được lưu trên thiết bị và, tùy theo cài đặt sao lưu Android của thiết bị, có thể được đưa vào bản sao lưu tài khoản Google; ipe không nhận bản sao lưu này. Gỡ ứng dụng hoặc đặt lại thiết bị có thể xóa dữ liệu cục bộ."],
       ["3. Trang web", "Trang web này lưu ngôn ngữ bạn chọn trong trình duyệt. GitHub Pages lưu trữ trang và có thể ghi địa chỉ IP vào nhật ký bảo mật. ipe không thu thập hoặc sử dụng nhật ký lưu trữ đó. Trang web không dùng công cụ phân tích hay theo dõi."],
       ["4. Thay đổi", "Chúng tôi sẽ cập nhật chính sách này nếu cách xử lý dữ liệu của ứng dụng thay đổi."]
     ],
@@ -177,9 +188,10 @@
   },
   "tr": {
     "contact_title": "İletişim",
+    "effective": "Yürürlük tarihi: 6 Aralık 2026",
     "privacy": [
       ["1. Oyunun topladığı bilgiler", "Deepaw kişisel veri toplamaz. ipe hesabı veya oyun sunucusu yoktur; reklam, analiz ya da izleme SDK'sı içermez. En iyi derinliğiniz ve fosil koleksiyonunuz cihazınızda saklanır. Sıralama tablolarını kullandığınızda puanınız ve platform takma adınız iOS'ta Apple Game Center'a, Android'de Google Play Games'e gönderilir; Apple veya Google bu bilgileri kendi gizlilik politikalarına göre işler. ipe bu bilgileri almaz."],
-      ["2. Cihazda saklama ve iCloud", "Oyun ilerlemesi cihazda saklanır. iOS'ta iCloud'u açarsanız ilerleme, aynı Apple hesabıyla oturum açmış cihazlar arasında kendi iCloud'unuz üzerinden eşitlenebilir. Eşitlemeyi Apple sağlar; ipe'nin sunucusu yoktur ve verileri almaz. Android'de ilerleme cihazda tutulur. Uygulamayı silmek veya cihazı sıfırlamak yerel verileri silebilir."],
+      ["2. Cihazda saklama ve iCloud", "Oyun ilerlemesi cihazda saklanır. iOS'ta iCloud'u açarsanız ilerleme, aynı Apple hesabıyla oturum açmış cihazlar arasında kendi iCloud'unuz üzerinden eşitlenebilir. Eşitlemeyi Apple sağlar; ipe'nin sunucusu yoktur ve verileri almaz. Android'de ilerleme cihazda tutulur ve cihazın Android yedekleme ayarlarına bağlı olarak bir Google hesabı yedeğine dahil edilebilir; ipe bu yedeği almaz. Uygulamayı silmek veya cihazı sıfırlamak yerel verileri silebilir."],
       ["3. Web sitesi", "Bu site seçtiğiniz dili tarayıcınızda saklar. GitHub Pages siteyi barındırır ve güvenlik günlüklerinde IP adreslerini kaydedebilir. ipe bu barındırma günlüklerini toplamaz veya kullanmaz. Sitede analiz ya da izleme araçları yoktur."],
       ["4. Değişiklikler", "Uygulamanın veri uygulamaları değişirse bu politikayı güncelleriz."]
     ],
