@@ -43,7 +43,15 @@ class SiteTest(unittest.TestCase):
     def test_policy_routes_and_domain_artifacts(self):
         self.assertEqual(self.files["CNAME"],b"deepaw.ipe.rest\n")
         self.assertIn(b"GitHub Pages",self.files["privacy/index.html"])
-        self.assertIn(b"no ads or purchases",self.files["terms/index.html"])
+        self.assertIn(b"Apple Game Center",self.files["privacy/index.html"])
+        self.assertIn(b"Google Play Games",self.files["privacy/index.html"])
+        self.assertIn(b"iCloud",self.files["privacy/index.html"])
+        self.assertNotIn(b"no ads or purchases",self.files["terms/index.html"])
+        for lang in languages.SUPPORTED:
+            for page in ("privacy", "terms"):
+                html=self.files[site.route(lang,page)[1:]+"index.html"]
+                self.assertIn(b"ipe.haven@gmail.com",html)
+                self.assertGreaterEqual(html.count(b"<h2>"),4)
         xml=ElementTree.fromstring(self.files["sitemap.xml"])
         root=Path(__file__).resolve().parents[1]
         published={slug:json.loads((root/"content/journal"/slug).read_text())["editions"] for slug in (root/"content/journal").glob("*.json")}

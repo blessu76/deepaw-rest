@@ -16,6 +16,7 @@ DOMAIN = "deepaw.ipe.rest"
 BASE = f"https://{DOMAIN}"
 CONTACT = "ipe.haven@gmail.com"
 PAGES = ("", "play", "journal", "privacy", "terms")
+LEGAL = json.loads((ROOT / "content/legal.json").read_text(encoding="utf-8"))
 
 COPY = {
  "en": {"brand":"Deepaw", "genre":"One-hand digging arcade", "tag":"Dig deep, little mole.", "desc":"Guide a little mole through five columns of earth. Choose left, down, or right, break rocks, collect gems, and keep ahead of the soil above.", "how":"How to play", "journal":"Journal", "privacy":"Privacy Policy", "terms":"Terms of Use", "menu":"Menu", "empty":"The first field note is in the works.", "play":"Web play is not available yet. Deepaw is being made for iOS and Android.", "privacy_body":"The website stores your selected language in this browser. GitHub Pages hosts this website and may record visitor IP addresses in security logs. The game stores your best depth and fossil discoveries on your device. The 1.0 game is planned to have no ads or purchases.", "terms_body":"Deepaw is an arcade game in development. The planned 1.0 version is free to play, with no ads or purchases. Game details and availability may change before release."},
@@ -64,8 +65,9 @@ def page_html(lang, page, c, posts=None):
         paragraphs = edition["body"] if isinstance(edition["body"],list) else [edition["body"]]
         body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(edition["summary"])}</p>{"".join("<p>"+esc(p)+"</p>" for p in paragraphs)}</article>'
     else:
-        text = c["privacy_body"] if page == "privacy" else c["terms_body"]
-        body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(text)}</p><h2>Contact</h2><p><a href="mailto:{CONTACT}">{CONTACT}</a></p></article>'
+        sections = LEGAL[lang][page]
+        rendered = "".join(f'<h2>{esc(heading)}</h2><p>{esc(paragraph)}</p>' for heading, paragraph in sections)
+        body = f'<article class="document"><h1>{esc(title)}</h1>{rendered}<h2>{esc(LEGAL[lang]["contact_title"])}</h2><p><a href="mailto:{CONTACT}">{CONTACT}</a></p></article>'
     js = hashlib.sha256((ROOT / "assets/site.js").read_bytes()).hexdigest()[:12]
     css = hashlib.sha256((ROOT / "assets/site.css").read_bytes()).hexdigest()[:12]
     og = hashlib.sha256((ROOT / "public/assets/og-image.png").read_bytes()).hexdigest()[:12]
