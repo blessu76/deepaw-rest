@@ -122,5 +122,34 @@ class SiteTest(unittest.TestCase):
         self.assertNotIn("privacy_body",source)
         self.assertNotIn("terms_body",source)
 
+    def test_home_title_never_repeats_brand(self):
+        for lang in languages.SUPPORTED:
+            html=self.files[site.route(lang)[1:]+"index.html"].decode()
+            title=re.search(r"<title>(.*?)</title>",html).group(1)
+            og=meta_content(html,prop="og:title")
+            self.assertNotEqual(title,"Deepaw · Deepaw",lang)
+            self.assertEqual(og,title,lang)
+            # 이름은 제목에 한 번만 나온다 (brand 가 "Deepaw" 인 언어는 "Deepaw" 만)
+            if site.copy_for(lang)["brand"]=="Deepaw":
+                self.assertEqual(title,"Deepaw",lang)
+            else:
+                self.assertEqual(title,site.copy_for(lang)["brand"]+" · Deepaw",lang)
+
+    def test_home_facts_cards_are_localized(self):
+        en_facts=site.COPY["en"]["facts"]
+        en_layers=site.COPY["en"]["layers"]
+        # 영어 원문 카드 문구가 그대로 박혀 있으면 안 된다
+        for lang in languages.SUPPORTED:
+            html=self.files[site.route(lang)[1:]+"index.html"].decode()
+            facts=site.copy_for(lang)["facts"]
+            layers=site.copy_for(lang)["layers"]
+            self.assertIn(f'<li>{facts}</li>',html,lang)
+            self.assertIn(f'<li>{layers}</li>',html,lang)
+            if lang!="en":
+                self.assertNotIn(en_facts,html,lang)
+                self.assertNotIn(en_layers,html,lang)
+                self.assertNotEqual(facts,en_facts,lang)
+                self.assertNotEqual(layers,en_layers,lang)
+
 
 if __name__=="__main__": unittest.main()
