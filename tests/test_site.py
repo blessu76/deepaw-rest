@@ -3,6 +3,7 @@ import json
 import hashlib
 import re
 import unittest
+from html import unescape as html_unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree
@@ -102,22 +103,46 @@ class SiteTest(unittest.TestCase):
         self.assertFalse(any((loc or "").endswith("/404.html") for loc in locs))
         self.assertNotIn(b"404.html",self.files["sitemap.xml"])
 
+    # 각 언어의 개인정보처리방침에는 Android 진행 데이터가 Google 계정 백업에
+    # 포함될 수 있다는 문장이 그대로 있어야 한다. 이 조각이 사라지면 실패한다.
+    ANDROID_BACKUP_PHRASES = {
+        "en":"included in a Google account backup",
+        "ko":"Google 계정 백업에 포함될 수 있습니다",
+        "ja":"Google アカウントのバックアップに含まれる場合があります",
+        "zh-Hant":"包含在 Google 帳戶備份中",
+        "es":"incluirse en una copia de seguridad de la cuenta de Google",
+        "pt-BR":"incluído em um backup da conta Google",
+        "fr":"incluse dans une sauvegarde du compte Google",
+        "de":"in einer Sicherung des Google-Kontos enthalten sein",
+        "id":"disertakan dalam cadangan Akun Google",
+        "th":"รวมอยู่ในการสำรองข้อมูลบัญชี Google",
+        "vi":"đưa vào bản sao lưu tài khoản Google",
+        "tr":"Google hesabı yedeğine dahil edilebilir",
+    }
+
     def test_all_languages_show_effective_date_and_android_backup(self):
+        self.assertEqual(set(self.ANDROID_BACKUP_PHRASES),set(languages.SUPPORTED))
         for lang in languages.SUPPORTED:
             for page in ("privacy","terms"):
                 html=self.files[site.route(lang,page)[1:]+"index.html"].decode()
+                self.assertIn('class="effective"',html,(lang,page))
                 self.assertIn("2026",html,(lang,page))
-                self.assertRegex(html,r"2026[-년 年/]|2026",(lang,page))
             privacy=self.files[site.route(lang,"privacy")[1:]+"index.html"].decode()
             self.assertIn("Android",privacy,lang)
-            self.assertRegex(privacy,r"[Bb]ackup|バックアップ|백업|備份|sauvegarde|Sicherung|cadangan|สำรองข้อมูล|sao lưu|sütun|copia|yedek",lang)
+            # 백업 문장 자체를 검사한다 — 이 조각이 빠지면 실패한다.
+            self.assertIn(html_unescape(self.ANDROID_BACKUP_PHRASES[lang]),html_unescape(privacy),lang)
 
-    def test_legal_sources_no_longer_carry_unused_body_copy(self):
+    def test_legal_pages_render_every_source_section(self):
         root=Path(__file__).resolve().parents[1]
         legal=json.loads((root/"content/legal.json").read_text())
         for lang in languages.SUPPORTED:
             self.assertNotIn("privacy_body",legal[lang])
             self.assertNotIn("terms_body",legal[lang])
+            for page in ("privacy","terms"):
+                html=html_unescape(self.files[site.route(lang,page)[1:]+"index.html"].decode())
+                self.assertTrue(legal[lang][page],(lang,page))
+                for heading,_ in legal[lang][page]:
+                    self.assertIn(heading,html,(lang,page,heading))
         source=(root/"scripts/build_site.py").read_text()
         self.assertNotIn("privacy_body",source)
         self.assertNotIn("terms_body",source)
@@ -150,6 +175,18 @@ class SiteTest(unittest.TestCase):
                 self.assertNotIn(en_layers,html,lang)
                 self.assertNotEqual(facts,en_facts,lang)
                 self.assertNotEqual(layers,en_layers,lang)
+
+    def test_home_art_placeholder_uses_localized_label_and_font_free_svg(self):
+        self.assertEqual(set(site.ART_ALT),set(languages.SUPPORTED))
+        for lang in languages.SUPPORTED:
+            html=self.files[site.route(lang)[1:]+"index.html"].decode()
+            alt=site.ART_ALT[lang]
+            self.assertIn(f'aria-label="{alt}"',html,lang)
+            # 글리프는 폰트에 따라 달라지지 않게 SVG 도형으로 그린다
+            self.assertIn('<circle',html,lang)
+            self.assertNotIn("◌",html,lang)
+        self.assertNotEqual(site.ART_ALT["en"],site.ART_ALT["ko"])
+        self.assertNotIn("◌",site.ART_GLYPH)
 
 
 if __name__=="__main__": unittest.main()

@@ -28,13 +28,31 @@ TRANSLATIONS = {
  "es":("Excava hondo, pequeño topo.","Arcade de excavación con una mano","Cómo jugar","Diario","Privacidad","Condiciones de uso","Menú","La primera nota está en preparación.","El juego web aún no está disponible. Deepaw se está creando para iOS y Android.","Guía a un pequeño topo por cinco columnas de tierra. Elige izquierda, abajo o derecha, rompe rocas, recoge gemas y no dejes que la tierra de arriba te alcance.","5 columnas · rocas · gemas","Campos → arcilla → fósiles → cuevas → magma → cristales"),
  "fr":("Creuse profond, petite taupe.","Arcade de creusement à une main","Comment jouer","Journal","Confidentialité","Conditions d’utilisation","Menu","La première note est en préparation.","Le jeu web n’est pas encore disponible. Deepaw est en développement pour iOS et Android.","Guide une petite taupe à travers cinq colonnes de terre. Choisis gauche, bas ou droite, brise les roches, ramasse les gemmes et garde une longueur d’avance sur la terre au-dessus.","5 colonnes · roches · gemmes","Champs → argile → fossiles → grottes → magma → cristaux"),
  "id":("Gali lebih dalam, tikus tanah kecil.","Arkade menggali satu tangan","Cara bermain","Jurnal","Privasi","Ketentuan penggunaan","Menu","Catatan pertama sedang disiapkan.","Permainan web belum tersedia. Deepaw sedang dibuat untuk iOS dan Android.","Pandu tikus tanah kecil melewati lima kolom tanah. Pilih kiri, bawah, atau kanan, pecahkan batu, kumpulkan permata, dan jangan sampai tertinggal dari tanah di atas.","5 kolom · batu · permata","Ladang → tanah liat → fosil → gua → magma → kristal"),
- "ja":("深く掘ろう、小さなモグラ。","片手で遊ぶ穴掘りアーケード","遊び方","開発日誌","プライバシーポリシー","利用規約","メニュー","最初の記事を準備中です。","ウェブ版はまだ遊べません。Deepaw は iOS と Android 向けに開発中です。","5 列の土を小さなモグラと掘り進みましょう。左・下・右を選び、岩を砕き、宝石を集めて、上から迫る土に追いつかれないように。","5 列 · 岩 · 宝石","土 → 粘土 → 化石 → 洞窟 → マグマ → 水晶"),
+ "ja":("深く掘ろう、小さなモグラ。","片手で遊ぶ穴掘りアーケード","遊び方","開発日誌","プライバシーポリシー","利用規約","メニュー","最初の記事を準備中です。","ウェブ版はまだ遊べません。Deepaw は iOS と Android 向けに開発中です。","5 列の土を小さなモグラと掘り進みましょう。左・下・右を選び、岩を砕き、宝石を集めて、上から迫る土に追いつかれないように。","5 列 · 岩 · 宝石","畑 → 粘土 → 化石 → 洞窟 → マグマ → 水晶"),
  "pt-BR":("Cave fundo, pequena toupeira.","Arcade de escavação com uma mão","Como jogar","Diário","Privacidade","Termos de uso","Menu","A primeira nota está sendo preparada.","O jogo para web ainda não está disponível. Deepaw está sendo feito para iOS e Android.","Guie uma pequena toupeira por cinco colunas de terra. Escolha esquerda, baixo ou direita, quebre rochas, colete gemas e não deixe a terra de cima alcançar você.","5 colunas · rochas · gemas","Campos → argila → fósseis → cavernas → magma → cristais"),
  "th":("ขุดให้ลึกนะ เจ้าตุ่นน้อย","เกมอาร์เคดขุดดินด้วยมือเดียว","วิธีเล่น","บันทึกการพัฒนา","นโยบายความเป็นส่วนตัว","ข้อกำหนดการใช้งาน","เมนู","กำลังเตรียมบันทึกแรก","เกมบนเว็บยังไม่พร้อมให้เล่น Deepaw กำลังพัฒนาสำหรับ iOS และ Android","พาเจ้าตุ่นน้อยขุดผ่านดินห้าคอลัมน์ เลือกซ้าย ล่าง หรือขวา ทุบหิน เก็บอัญมณี และอย่าให้ดินด้านบนตามทัน","5 คอลัมน์ · หิน · อัญมณี","ทุ่ง → ดินเหนียว → ฟอสซิล → ถ้ำ → แมกมา → คริสตัล"),
  "tr":("Derine kaz, küçük köstebek.","Tek elle kazı arcade oyunu","Nasıl oynanır","Günlük","Gizlilik","Kullanım koşulları","Menü","İlk not hazırlanıyor.","Web oyunu henüz kullanılamıyor. Deepaw iOS ve Android için geliştiriliyor.","Küçük bir köstebeği beş toprak sütunundan geçir. Sol, aşağı ya da sağı seç, kayaları kır, mücevherleri topla ve üstteki toprağın sana yetişmesine izin verme.","5 sütun · kayalar · mücevherler","Tarlalar → kil → fosiller → mağaralar → magma → kristaller"),
  "vi":("Đào sâu nhé, chuột chũi nhỏ.","Trò chơi đào đất arcade bằng một tay","Cách chơi","Nhật ký","Quyền riêng tư","Điều khoản sử dụng","Menu","Ghi chú đầu tiên đang được chuẩn bị.","Trò chơi web chưa có sẵn. Deepaw đang được phát triển cho iOS và Android.","Dẫn chú chuột chũi nhỏ qua năm cột đất. Chọn trái, xuống hoặc phải, đập đá, nhặt ngọc và đừng để đất phía trên đuổi kịp.","5 cột · đá · ngọc","Cánh đồng → đất sét → hóa thạch → hang → dung nham → pha lê"),
- "zh-Hant":("挖深一點，小鼴鼠。","單手挖掘街機遊戲","遊戲方式","開發日誌","隱私權政策","使用條款","選單","第一篇紀錄正在準備中。","網頁版尚未開放遊玩。Deepaw 正在為 iOS 與 Android 開發。","帶領小鼴鼠挖過五條通道。選擇左、下或右，敲碎岩石、收集寶石，別讓上方的泥土追上你。","5 條 · 岩石 · 寶石","田野 → 黏土 → 化石 → 洞穴 → 岩漿 → 水晶"),
+ "zh-Hant":("挖深一點，小鼴鼠。","單手挖掘街機遊戲","遊戲方式","開發日誌","隱私權政策","使用條款","選單","第一篇紀錄正在準備中。","網頁版尚未開放遊玩。Deepaw 正在為 iOS 與 Android 開發。","帶領小鼴鼠挖過五條通道。選擇左、下或右，敲碎岩石、收集寶石，別讓上方的泥土追上你。","5 條通道 · 岩石 · 寶石","田野 → 黏土 → 化石 → 洞穴 → 岩漿 → 水晶"),
 }
+
+ART_ALT = {
+ "en":"Deepaw art placeholder",
+ "ko":"꾹꾹 땅굴 임시 그림",
+ "ja":"Deepaw 仮アート",
+ "zh-Hant":"Deepaw 臨時插圖",
+ "es":"Ilustración provisional de Deepaw",
+ "pt-BR":"Arte provisória de Deepaw",
+ "fr":"Illustration provisoire de Deepaw",
+ "de":"Vorläufige Deepaw-Grafik",
+ "id":"Gambar sementara Deepaw",
+ "th":"ภาพชั่วคราวของ Deepaw",
+ "vi":"Hình tạm thời của Deepaw",
+ "tr":"Deepaw geçici görseli",
+}
+ART_GLYPH = ('<svg viewBox="0 0 100 100" aria-hidden="true">'
+ '<circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="6" '
+ 'stroke-linecap="round" stroke-dasharray="11 9"/></svg>')
 
 def copy_for(lang):
     if lang in COPY: return COPY[lang]
@@ -56,7 +74,7 @@ def page_html(lang, page, c, posts=None):
     options = "".join(f'<option value="{route(code,page)}"{" selected" if code==lang else ""}>{esc(languages.NAMES[code])}</option>' for code in languages.SUPPORTED)
     navigation = "".join(f'<a href="{route(lang,p)}">{esc(label)}</a>' for p,label in (("play",c["how"]),("journal",c["journal"]),("privacy",c["privacy"]),("terms",c["terms"])))
     if page == "":
-        body = f'<section class="hero"><div><p class="eyebrow">{esc(c["genre"])}</p><h1>{esc(c["tag"])}</h1><p>{esc(c["desc"])}</p><a class="button" href="{route(lang,"play")}">{esc(c["how"])}</a></div><div class="art-placeholder" aria-label="Deepaw art placeholder"><span>◌</span><small>DEEPAW · ART PREVIEW</small></div></section><section class="facts"><h2>{esc(c["how"])}</h2><ul><li>↙ &nbsp; ↓ &nbsp; ↘</li><li>{esc(c["facts"])}</li><li>{esc(c["layers"])}</li></ul></section>'
+        body = f'<section class="hero"><div><p class="eyebrow">{esc(c["genre"])}</p><h1>{esc(c["tag"])}</h1><p>{esc(c["desc"])}</p><a class="button" href="{route(lang,"play")}">{esc(c["how"])}</a></div><div class="art-placeholder" role="img" aria-label="{esc(ART_ALT[lang])}">{ART_GLYPH}<small>DEEPAW · ART PREVIEW</small></div></section><section class="facts"><h2>{esc(c["how"])}</h2><ul><li>↙ &nbsp; ↓ &nbsp; ↘</li><li>{esc(c["facts"])}</li><li>{esc(c["layers"])}</li></ul></section>'
     elif page == "play": body = f'<article class="document"><h1>{esc(title)}</h1><p>{esc(c["play"])}</p></article>'
     elif page == "journal":
         cards = "".join(f'<li><a href="{route(lang,"journal/"+post_slug)}"><h2>{esc(post[lang]["title"])}</h2><p>{esc(post[lang]["summary"])}</p></a></li>' for post_slug,post in posts.items())
